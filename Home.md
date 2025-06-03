@@ -2,6 +2,11 @@
 
 *First proposed by Jon Stiles while mowing the lawn on June 3, 2025.*
 
+
+![ChatGPT Image Jun 3, 2025, 11_01_38 AM](https://github.com/user-attachments/assets/8ba3586b-aab5-44b6-b5cc-987af812cee0)
+
+
+
 ---
 
 ## 🧠 Concept Overview
